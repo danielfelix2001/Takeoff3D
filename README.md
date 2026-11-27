@@ -38,9 +38,13 @@ This software is a personal engineering and software development project. Its ca
 ## Running the Application
 
 1. Clone or download this repository.
-2. Open `Takeoff3D.html` in a modern web browser.
+2. Open `Takeoff3D_Beta_1.0.0.html` in a modern web browser.
 
-Some dependencies may be loaded through external CDN links. An internet connection may therefore be required.
+The application loads several dependencies from external CDNs, so an internet connection is required for those features. See [Third-Party Dependencies and Licenses](THIRD_PARTY_NOTICES.md) for versions, sources, and license acknowledgments.
+
+## Third-Party Dependencies and Licenses
+
+This project uses third-party software under its respective open-source licenses. The dependency versions, CDN sources, and license texts are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Motivation
 
